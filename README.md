@@ -59,9 +59,24 @@ Based in : New Delhi, India
 
 ## 🏢 Experience
 
-**AI / ML Intern — Flourish Digital Pvt. Ltd.**
+**Artificial Intelligence Engineer — Swacch Secure & Techno Services** *(On-site · New Delhi, India)*
+- Timeline: Apr 2026 – Present
+  - ↳ Specializing in ERP system development and AI automation, building and scaling enterprise ERP solutions
+  - ↳ Driving intelligent automation across the platform through Agentic AI implementation and RAG pipelines
+  - ↳ Conducting LLM evaluation and benchmarking to ensure reliable model performance
+  - ↳ Merging traditional enterprise software with autonomous, AI-driven systems to streamline operations and enable smarter decision-making
+
+**AI Project Intern — Infosys Springboard** *(Internship 6.0 · Batch B13 · Remote)*
+- Timeline: Feb 2026 – Apr 2026 *(2 months)*
+  - ↳ Worked on **AI-Powered Knowledge Engine for Smart Support and Ticket Resolution** to streamline support request handling
+  - ↳ Contributed to the development of an intelligent workflow for processing support queries and assisting ticket resolution
+  - ↳ Explored AI-driven knowledge retrieval to improve support information access and query handling
+
+**AI / ML Intern — Flourish Digital Pvt. Ltd.** *(Remote · New Delhi, India)*
 - Timeline: Aug 2025 – Dec 2025 *(5 months)*
-  - ↳ Designed & deployed production-grade RAG-based chatbots
+  - ↳ Designed & deployed production-grade RAG-based chatbots using LangChain and FastAPI
+  - ↳ Built the FastAPI backend with REST API endpoints, JWT authentication, and data validation, and created AI-powered social media caption generation with hashtags using LLMs
+  - ↳ Worked with ChromaDB and FAISS for chatbot knowledge storage and retrieval, and MongoDB for user details and activity data
   - ↳ Gained deep practical exposure to LLM and RAG systems, their strengths, & limitations
 
 ---
@@ -71,7 +86,7 @@ Based in : New Delhi, India
 - 🦜 Advanced RAG pipelines with **LangChain + LLMs**
 - 🤖 Agentic AI workflows using **LangGraph**
 - 🧩 Multi-agent systems with **Google ADK**
-- 🐳 **Docker** for containerization & scalable deployments
+- 🔌 **MCP (Model Context Protocol)** — exploring & building remote MCP servers with **FastMCP**
 
 ---
 
@@ -186,6 +201,61 @@ flowchart LR
 
 ---
 
+### 🔌 One-Tap Calendar Reminder — Remote MCP Server
+
+<a href="https://github.com/Amaan7040/One-Tap-Calendar-Reminder-MCP-Server">
+  <img src="https://img.shields.io/badge/GitHub-Source%20Code-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+<a href="https://lnkd.in/p/ggnVCtQ7">
+  <img src="https://img.shields.io/badge/LinkedIn-View%20Post-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<br/><br/>
+
+> **Important:** This is an **exploratory, read-only, stateless remote MCP server** built purely for **my own learning and hands-on understanding** of how remote MCP servers get deployed, connect remotely, and work in real-life workflows. It is **zero-config** (no databases, no OAuth flows, no API keys) and **completely safe to connect and use**.
+
+**Public Remote MCP URL:**
+```text
+[https://calendar-reminder.fastmcp.app/mcp](https://calendar-reminder.fastmcp.app/mcp)
+```
+
+Built with **FastMCP**, it converts natural language prompts or messy text schedules (exam datesheets, trip itineraries, meeting notes) into universal **RFC 5545 `.ics` calendar files** with custom alert reminders, alongside **1-click Google Calendar & Outlook Web links**.
+
+<table>
+  <tr>
+    <td>🔹 <b><code>create_single_event</code></b></td>
+    <td>Generates single invites with multiple custom alerts and automatic device timezone (<code>LOCAL</code>) detection</td>
+  </tr>
+  <tr>
+    <td>🔹 <b><code>create_multi_event_schedule</code></b></td>
+    <td>Bundles multiple events into a single downloadable <code>.ics</code> file for one-tap import</td>
+  </tr>
+  <tr>
+    <td>🔹 <b><code>create_recurring_event</code></b></td>
+    <td>Handles repeating routines with full <code>RRULE</code> support (daily, weekly, custom weekdays)</td>
+  </tr>
+  <tr>
+    <td>🔹 <b><code>inspect_ics_content</code></b></td>
+    <td>Validates and summarizes raw <code>.ics</code> payloads before you import them</td>
+  </tr>
+  <tr>
+    <td>🔹 <b>Presets &amp; Prompt Template</b></td>
+    <td>Built-in <code>calendar://presets</code> resource &amp; <code>text_to_calendar_schedule</code> prompt template for 1-click text-to-schedule conversion</td>
+  </tr>
+</table>
+
+<br/>
+
+**⚡ Try it in Claude Desktop (30 seconds):**
+1. Open **Claude Desktop** → **Settings** → **Connectors** (or **Plugins**)
+2. Click **"Add Custom Connector"**
+3. Paste: `https://calendar-reminder.fastmcp.app/mcp`
+4. Leave authentication blank, hit **Add**, and ask Claude to set a reminder or turn any schedule into a calendar file.
+
+<br/>
+
+---
+
 ## 💻 Tech Stack
 
 <br/>
@@ -234,12 +304,33 @@ current_focus = {
     "RAG Pipelines"   : "Advanced retrieval strategies & hybrid search",
     "Agentic AI"      : "Multi-agent orchestration with LangGraph",
     "Google ADK"      : "Building multi-agent systems with Google's Agent Development Kit",
-    "Docker"          : "Containerization & scalable deployments",
-    "LLM Fine-tuning" : "Adapting models for domain-specific tasks",
+    "MCP"             : "Exploring & building remote Model Context Protocol servers with FastMCP",
 }
 ```
 
 > 🧪 My Google ADK learning projects → [Google-Agent-Development-Kit](https://github.com/Amaan7040/Google-Agent-Development-Kit)
+>
+> 🔌 My Remote MCP learning project → [One-Tap-Calendar-Reminder-MCP-Server](https://github.com/Amaan7040/One-Tap-Calendar-Reminder-MCP-Server)
+
+<br/>
+
+---
+
+## 🔌 Try My Remote MCP Server
+
+<div align="center">
+
+> 🧪 Exploratory, read-only & stateless remote MCP server — built purely for **my own learning & understanding** (no database, no OAuth, no API keys) and **completely safe to connect and use**!
+>
+> Paste in **Claude Desktop → Settings → Connectors → Add Custom Connector**:
+> `https://calendar-reminder.fastmcp.app/mcp`
+
+<br/>
+
+[![GitHub Repo](https://img.shields.io/badge/🔌%20MCP%20GITHUB%20REPO-Click%20Here%20%E2%86%92-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Amaan7040/One-Tap-Calendar-Reminder-MCP-Server)
+[![LinkedIn Post](https://img.shields.io/badge/LinkedIn-View%20Post-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://lnkd.in/p/ggnVCtQ7)
+
+</div>
 
 <br/>
 
